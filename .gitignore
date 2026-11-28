@@ -1,0 +1,13 @@
+# Pythonのキャッシュファイル
+__pycache__/
+*.pyc
+
+# Pythonの仮想環境
+.venv/
+venv/
+
+# 環境変数・機密情報
+.env
+
+# macOSの自動生成ファイル
+.DS_Store
