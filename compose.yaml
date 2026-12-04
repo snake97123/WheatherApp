@@ -1,6 +1,8 @@
-services: # サービスに関する定義を行う場所。WebアプリならPHPやDBなど複数のサービスを起動することがあるので、複数設定することもある。
-  weather:    # サービス名、今回はどのような記載でも問題ない。
-    build: .  # イメージをビルドする時のビルドコンテキストを指している。
-    volumes:  # : の左側がローカルPC、右側がコンテナ内のディレクトリを表しています。
+services:
+  weather:
+    build: .
+    volumes:
+      # ホスト側のコードをコンテナから参照し、編集を再ビルドなしで反映する。
       - .:/app
+    # 起動後に docker compose exec で CLI を繰り返し実行できるよう待機する。
     command: ["sleep", "infinity"]

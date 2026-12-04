@@ -1,7 +1,7 @@
 FROM python:3.15-slim 
 
-# コンテナ内の作業ディレクトリを設定している。以下のコマンドを実行した時、app/wheather.pyが実行される
-# docker compose exec weather python weather.py
+# コンテナ内の /app/weather.py を実行する例
+# docker compose exec weather python weather.py Tokyo
 WORKDIR /app
 
 # ローカルファイルをDocker内のディレクトリにコピーしている。
